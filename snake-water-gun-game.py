@@ -13,7 +13,7 @@ you = youDict[youstr]
 
 # By now we have 2 numbers (variables), you and computer
 
-print(f"You chose {reverseDict[you]}\nComputer chose {reverseDict[computer]}")
+print(f"You chose {reverseDict[you]}\nComputer chose {reverseDict[computer]}") 
 
 if(computer == you):
     print("Its a draw")
@@ -39,3 +39,4 @@ else:
 
     else:
         print("Something went wrong!")
+        
